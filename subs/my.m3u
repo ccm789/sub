@@ -29,10 +29,6 @@ http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8
 #EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV15" group-title="北京银河",CCTV15
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8
-#EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV5+" group-title="北京银河",CCTV5+
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5PLUS-HQ/G_CCTV-5PLUS-HQ.m3u8
-#EXTINF:-1 tvg-id="CCTV16" tvg-name="CCTV16" group-title="北京银河",CCTV16
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-16-HQ/G_CCTV-16-HQ.m3u8
 #EXTINF:-1 tvg-id="CCTV17" tvg-name="CCTV17" group-title="北京银河",CCTV17
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8
 #EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" group-title="北京银河",安徽卫视
@@ -115,50 +111,6 @@ http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JILIN-HQ/G_JILIN-HQ.m3u8
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XIAMEN/G_XIAMEN.m3u8
 #EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" group-title="北京银河",深圳卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHENZHEN-HQ/G_SHENZHEN-HQ.m3u8
-#EXTINF:-1 tvg-id="安多卫视" tvg-name="安多卫视" group-title="北京银河",安多卫视
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_ANDUO/G_ANDUO.m3u8
-#EXTINF:-1 tvg-id="大湾区卫视" tvg-name="大湾区卫视" group-title="北京银河",大湾区卫视
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_NANFANG/G_NANFANG.m3u8
-#EXTINF:-1 tvg-id="康巴卫视" tvg-name="康巴卫视" group-title="北京银河",康巴卫视
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_KANGBA/G_KANGBA.m3u8
-#EXTINF:-1 tvg-id="农林卫视" tvg-name="农林卫视" group-title="北京银河",农林卫视
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_NONGLIN/G_NONGLIN.m3u8
-#EXTINF:-1 tvg-id="北京纪实科教" tvg-name="北京纪实科教" group-title="北京银河",北京纪实科教
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_BEIJINGJS-HD/G_BEIJINGJS-HD.m3u8
-#EXTINF:-1 tvg-id="发现之旅" tvg-name="发现之旅" group-title="北京银河",发现之旅
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_FAXIANZL/G_FAXIANZL.m3u8
-#EXTINF:-1 tvg-id="国学" tvg-name="国学" group-title="北京银河",国学
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUOXUE/G_GUOXUE.m3u8
-#EXTINF:-1 tvg-id="家庭理财" tvg-name="家庭理财" group-title="北京银河",家庭理财
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIATINGLC/G_JIATINGLC.m3u8
-#EXTINF:-1 tvg-id="嘉佳卡通" tvg-name="嘉佳卡通" group-title="北京银河",嘉佳卡通
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIAJIA/G_JIAJIA.m3u8
-#EXTINF:-1 tvg-id="老故事" tvg-name="老故事" group-title="北京银河",老故事
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_LAOGUSHI/G_LAOGUSHI.m3u8
-#EXTINF:-1 tvg-id="天元围棋" tvg-name="天元围棋" group-title="北京银河",天元围棋
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_TIANYUANWQ/G_TIANYUANWQ.m3u8
-#EXTINF:-1 tvg-id="优漫卡通" tvg-name="优漫卡通" group-title="北京银河",优漫卡通
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_YOUMAN/G_YOUMAN.m3u8
-#EXTINF:-1 tvg-id="早期教育" tvg-name="早期教育" group-title="北京银河",早期教育
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CETV-ZQJY/G_CETV-ZQJY.m3u8
-#EXTINF:-1 tvg-id="中国教育3台" tvg-name="中国教育3台" group-title="北京银河",中国教育3台
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CETV-3/G_CETV-3.m3u8
-#EXTINF:-1 tvg-id="中华美食" tvg-name="中华美食" group-title="北京银河",中华美食
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_ZHONGHUAMS/G_ZHONGHUAMS.m3u8
-#EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" group-title="北京银河",CGTN
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-NEWS/G_CCTV-NEWS.m3u8
-#EXTINF:-1 tvg-id="CGTN阿拉伯语" tvg-name="CGTN阿拉伯语" group-title="北京银河",CGTN阿拉伯语
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CGTN_A/G_CGTN_A.m3u8
-#EXTINF:-1 tvg-id="CGTN俄语" tvg-name="CGTN俄语" group-title="北京银河",CGTN俄语
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CGTN-PYCCNN/G_CGTN-PYCCNN.m3u8
-#EXTINF:-1 tvg-id="CGTN法语" tvg-name="CGTN法语" group-title="北京银河",CGTN法语
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CGTN-FRANCAIS/G_CGTN-FRANCAIS.m3u8
-#EXTINF:-1 tvg-id="CGTN西班牙语" tvg-name="CGTN西班牙语" group-title="北京银河",CGTN西班牙语
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CGTN-ESPANOL/G_CGTN-ESPANOL.m3u8
-#EXTINF:-1 tvg-id="三沙卫视" tvg-name="三沙卫视" group-title="北京银河",三沙卫视
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SANSHA-HQ/G_SANSHA-HQ.m3u8
-#EXTINF:-1 tvg-id="延边卫视" tvg-name="延边卫视" group-title="北京银河",延边卫视
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_YANBIAN/G_YANBIAN.m3u8
 #EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" group-title="北京银河",北京卫视
 http://43.132.81.161:80/brtv-play.v.btime.com/live/btv_sn_20170706_s1.m3u8
 #EXTINF:-1 tvg-id="BRTV文艺" tvg-name="BRTV文艺" group-title="北京银河",BRTV文艺
@@ -173,5 +125,3 @@ http://43.132.81.161:80/brtv-play.v.btime.com/live/btv_sn_20170706_s5.m3u8
 http://43.132.81.161:80/brtv-play.v.btime.com/live/btv_sn_20170706_s7.m3u8
 #EXTINF:-1 tvg-id="BRTV新闻" tvg-name="BRTV新闻" group-title="北京银河",BRTV新闻
 http://43.132.81.161:80/brtv-play.v.btime.com/live/btv_sn_20170706_s9.m3u8
-#EXTINF:-1 tvg-id="卡酷少儿" tvg-name="卡酷少儿" group-title="北京银河",卡酷少儿
-http://43.132.81.161:80/brtv-play.v.btime.com/live/btv_sn_20170706_s10.m3u8
